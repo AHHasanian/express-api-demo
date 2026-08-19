@@ -10,7 +10,7 @@ app.use("/api/health", healthRouter);
 
 app.get("/api", (req, res) => {
   res.json({
-    message: "API is working!",
+    message: "API is working! on dev container",
   });
 });
 
